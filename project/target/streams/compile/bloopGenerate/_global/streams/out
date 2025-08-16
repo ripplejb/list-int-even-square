@@ -1,0 +1,4 @@
+[debug] [list-int-even-square-build] Classpath dependencies List()
+[debug] [list-int-even-square-build] Dependencies from configurations List()
+[debug] Bloop wrote the configuration of project 'list-int-even-square-build' to '/tmp/list-int-even-square/project/.bloop/list-int-even-square-build.json'
+[success] Generated .bloop/list-int-even-square-build.json

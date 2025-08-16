@@ -1,0 +1,211 @@
+2025.08.16 02:01:31 INFO  Started: Metals version 1.6.2 in folders '/tmp/list-int-even-square' for client Visual Studio Code 1.103.1.
+2025.08.16 02:01:35 INFO  running '/usr/lib/jvm/java-21-openjdk/bin/java -Djline.terminal=jline.UnsupportedTerminal -Dsbt.log.noformat=true -Dfile.encoding=UTF-8 -jar /tmp/metals13833366100624290912/sbt-launch.jar -Dbloop.export-jar-classifiers=sources bloopInstall'
+2025.08.16 02:01:35 ERROR [info] [launcher] getting org.scala-sbt sbt 1.11.4  (this may take some time)...
+2025.08.16 02:01:36 WARN  no build target for: /tmp/list-int-even-square/project/metals.sbt
+2025.08.16 02:01:36 INFO  no build target found for /tmp/list-int-even-square/project/metals.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:01:39 ERROR [info] [launcher] getting Scala 2.12.20 (for sbt)...
+2025.08.16 02:01:39 INFO  [info] welcome to sbt 1.11.4 (Arch Linux Java 21.0.8)
+2025.08.16 02:01:39 INFO  Shutting down server
+2025.08.16 02:01:39 INFO  shutting down Metals
+2025.08.16 02:01:40 INFO  time: ran 'sbt bloopInstall' in 4.3s
+2025.08.16 02:01:40 ERROR sbt command failed: /usr/lib/jvm/java-21-openjdk/bin/java -Djline.terminal=jline.UnsupportedTerminal -Dsbt.log.noformat=true -Dfile.encoding=UTF-8 -jar /tmp/metals13833366100624290912/sbt-launch.jar -Dbloop.export-jar-classifiers=sources bloopInstall
+2025.08.16 02:01:39 INFO  Exiting server
+2025.08.16 02:01:50 INFO  Started: Metals version 1.6.2 in folders '/tmp/list-int-even-square' for client Visual Studio Code 1.103.1.
+2025.08.16 02:01:51 INFO  skipping build import with status 'Started'
+2025.08.16 02:01:59 INFO  no build target found for /tmp/list-int-even-square/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:01:59 WARN  no build target for: /tmp/list-int-even-square/build.sbt
+2025.08.16 02:01:59 INFO  no build target found for /tmp/list-int-even-square/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:01:59 WARN  Could not find semantic tokens for: file:///tmp/list-int-even-square/build.sbt
+2025.08.16 02:01:59 INFO  no build target found for /tmp/list-int-even-square/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:02:00 INFO  no build target found for /tmp/list-int-even-square/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:02:00 WARN  Could not find semantic tokens for: file:///tmp/list-int-even-square/build.sbt
+2025.08.16 02:02:07 INFO  no build target found for /tmp/list-int-even-square/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:02:07 INFO  no build target found for /tmp/list-int-even-square/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:02:10 INFO  no build target found for /tmp/list-int-even-square/build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:02:10 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:02:10 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:02:10 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:02:10 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:02:10 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:19 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:19 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:20 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:20 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:20 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:21 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:04:21 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:23 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:24 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:24 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:24 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:04:24 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:25 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:25 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:25 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:25 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:25 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:25 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:24 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:25 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:25 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:25 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:25 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:25 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:25 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:26 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:26 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:26 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:26 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:26 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:26 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:26 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:26 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:27 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:28 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:04:28 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:27 INFO  Created report: Optional[file:///tmp/list-int-even-square/file:/tmp/list-int-even-square/src/main/scala/Main.scala]
+2025.08.16 02:04:27 INFO  expected identifier; obtained eof (full report at: "/tmp/list-int-even-square/.metals/.reports/metals/2025-08-16/r_scala-toplevel-mtags_02-04-28-159.md")
+2025.08.16 02:04:34 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:34 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:34 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:34 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:34 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:34 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:34 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:34 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:34 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:34 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:35 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:35 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:35 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:35 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:35 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:35 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:04:35 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:36 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:39 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:04:40 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:40 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:40 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:40 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:41 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:40 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:41 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:40 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:40 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:40 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:40 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:41 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:40 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:40 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:42 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:42 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:42 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:42 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:04:42 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:42 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:46 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:46 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:46 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:46 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:47 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:04:47 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:55 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:58 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:04:58 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:00 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:02 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:03 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:03 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:03 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:04 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:05:04 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:06 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:06 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:06 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:06 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:06 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:06 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:07 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:06 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:06 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:07 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:06 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:07 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:07 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:05:08 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:08 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:08 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:09 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:09 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:10 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:05:10 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:10 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:10 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:10 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:10 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:10 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:05:11 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:11 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:11 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:11 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:12 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:05:12 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:12 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:12 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:12 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:13 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:13 WARN  no build target for: /tmp/list-int-even-square/src/main/scala/Main.scala
+2025.08.16 02:05:13 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:16 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:18 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:19 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:19 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:19 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:19 INFO  no build target found for /tmp/list-int-even-square/src/main/scala/Main.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.16 02:05:59 INFO  running '/usr/lib/jvm/java-21-openjdk/bin/java -Djline.terminal=jline.UnsupportedTerminal -Dsbt.log.noformat=true -Dfile.encoding=UTF-8 -jar /tmp/metals6868490420856478537/sbt-launch.jar -Dbloop.export-jar-classifiers=sources bloopInstall'
+2025.08.16 02:05:59 INFO  [info] welcome to sbt 1.11.4 (Arch Linux Java 21.0.8)
+2025.08.16 02:05:59 INFO  [info] loading settings for project list-int-even-square-build-build from metals.sbt...
+2025.08.16 02:05:59 INFO  [info] loading project definition from /tmp/list-int-even-square/project/project
+2025.08.16 02:06:02 INFO  [info] loading settings for project list-int-even-square-build from metals.sbt...
+2025.08.16 02:06:02 INFO  [info] loading project definition from /tmp/list-int-even-square/project
+2025.08.16 02:06:03 INFO  [success] Generated .bloop/list-int-even-square-build.json
+2025.08.16 02:06:03 INFO  [success] Total time: 1 s, completed Aug 16, 2025, 2:06:03 AM
+2025.08.16 02:06:03 INFO  [info] loading settings for project list-int-even-square from build.sbt...
+2025.08.16 02:06:03 INFO  [info] set current project to hello-world (in build file:/tmp/list-int-even-square/)
+2025.08.16 02:06:05 INFO  [success] Generated .bloop/list-int-even-square-test.json
+2025.08.16 02:06:05 INFO  [success] Generated .bloop/list-int-even-square.json
+2025.08.16 02:06:05 INFO  [success] Total time: 1 s, completed Aug 16, 2025, 2:06:05 AM
+2025.08.16 02:06:05 INFO  time: ran 'sbt bloopInstall' in 6.03s
+2025.08.16 02:06:05 INFO  Attempting to connect to the build server...
+2025.08.16 02:06:05 INFO  No running Bloop server found, starting one.
+2025.08.16 02:06:08 INFO  Starting compilation server
+2025.08.16 02:06:08 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /tmp/list-int-even-square/.metals/bsp.trace.json or /home/ripalb/.cache/metals/bsp.trace.json
+2025.08.16 02:06:10 INFO  Attempting to connect to the build server...
+2025.08.16 02:06:10 INFO  Found a Bloop server running
+2025.08.16 02:06:10 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /tmp/list-int-even-square/project/.metals/bsp.trace.json or /home/ripalb/.cache/metals/bsp.trace.json
+2025.08.16 02:06:10 INFO  time: Connected to build server in 5.08s
+2025.08.16 02:06:10 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.16 02:06:11 WARN  2.13.12 is no longer supported in the current Metals versions, using the last known supported version 1.4.2
+2025.08.16 02:06:13 WARN  Could not find java sources in /usr/lib/jvm/src.zip, /usr/lib/jvm/lib/src.zip, /usr/lib/jvm/java-21-openjdk/src.zip, /usr/lib/jvm/java-21-openjdk/lib/src.zip. Java symbols will not be available.
+2025.08.16 02:06:14 INFO  time: indexed workspace in 4.1s
+2025.08.16 02:06:15 INFO  compiling list-int-even-square (1 scala source)
+2025.08.16 02:06:15 INFO  time: compiled list-int-even-square in 0.52s
+2025.08.16 02:06:59 INFO  compiling list-int-even-square (1 scala source)
+2025.08.16 02:06:59 INFO  time: compiled list-int-even-square in 0.73s
+Aug 16, 2025 2:07:08 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Aug 16, 2025 2:07:08 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
